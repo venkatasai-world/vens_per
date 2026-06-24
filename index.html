@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merugu Venkata Sai | Connect</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(-45deg,#0f172a,#1e293b,#4338ca,#06b6d4);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:100%;
+    max-width:500px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:30px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#06b6d4,#4f46e5);
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+    border:4px solid rgba(255,255,255,.2);
+}
+
+h1{
+    color:white;
+    margin-top:20px;
+    font-size:28px;
+}
+
+.subtitle{
+    color:#dbeafe;
+    margin-top:8px;
+    margin-bottom:25px;
+}
+
+.links{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.links a{
+    text-decoration:none;
+    color:white;
+    padding:16px 20px;
+    border-radius:16px;
+    background:rgba(255,255,255,.12);
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:17px;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.links a:hover{
+    transform:translateY(-4px) scale(1.02);
+    background:rgba(255,255,255,.2);
+}
+
+.links i{
+    width:25px;
+    font-size:20px;
+}
+
+.footer{
+    margin-top:25px;
+    color:#cbd5e1;
+    font-size:14px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="avatar">VS</div>
+
+    <h1>Merugu Venkata Sai</h1>
+
+    <p class="subtitle">
+        AI & ML Developer • B.Tech CSE (AI & ML)
+    </p>
+
+    <div class="links">
+
+        <a href="tel:+91939002172">
+            <i class="fas fa-phone"></i>
+            Call Me
+        </a>
+
+        <a href="sms:+91939002172">
+            <i class="fas fa-message"></i>
+            Send Message
+        </a>
+
+        <a href="upi://pay?pa=939002172@ibl&pn=Merugu%20Venkata%20Sai">
+            <i class="fas fa-money-bill-wave"></i>
+            PhonePe Payment
+        </a>
+
+        <a href="https://www.linkedin.com/in/venkatasai-merugu-25aa14296/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+            LinkedIn
+        </a>
+
+        <a href="https://venkatasai.pages.dev" target="_blank">
+            <i class="fas fa-globe"></i>
+            Portfolio
+        </a>
+
+        <a href="https://venkatasaiblogs.vercel.app" target="_blank">
+            <i class="fas fa-blog"></i>
+            Blog Website
+        </a>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Merugu Venkata Sai
+    </div>
+
+</div>
+
+</body>
+</html>
